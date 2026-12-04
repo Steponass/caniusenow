@@ -1,8 +1,8 @@
 {
   "id": "mdn-http.headers.Permissions-Policy.focus-without-user-activation",
   "source": "mdnbcd",
-  "name": "`focus-without-user-activation`",
-  "description": "",
+  "name": "focus-without-user-activation permissions policy",
+  "description": "The focus-without-user-activation permissions policy controls whether embedded documents can take focus programmatically without a user gesture. When the policy is disabled to prevent unwanted focus stealing, embedded focusing, such as autofocus or window.focus(), is blocked.",
   "category": "Other",
   "links": [],
   "support": {
@@ -65,7 +65,13 @@
       "source": "mdnbcd",
       "id": "http.headers.Permissions-Policy.focus-without-user-activation"
     },
-    "supplementary": []
+    "supplementary": [
+      {
+        "source": "webfeatures",
+        "id": "focus-without-user-activation",
+        "matched": "exact"
+      }
+    ]
   },
-  "caniuseUrl": "https://caniuse.com/?search=%60focus-without-user-activation%60"
+  "caniuseUrl": "https://caniuse.com/?search=focus-without-user-activation%20permissions%20policy"
 }
