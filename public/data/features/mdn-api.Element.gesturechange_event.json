@@ -7,13 +7,14 @@
   "mdn": "https://developer.mozilla.org/docs/Web/API/Element/gesturechange_event",
   "links": [],
   "support": {
+    "saf": {
+      "current": "y",
+      "firstFull": "9.1"
+    },
     "chr": {
       "current": "n"
     },
     "ffx": {
-      "current": "n"
-    },
-    "saf": {
       "current": "n"
     },
     "edg": {
@@ -26,7 +27,8 @@
       "current": "n"
     },
     "ios_saf": {
-      "current": "n"
+      "current": "y",
+      "firstFull": "9.1"
     },
     "an_chr": {
       "current": "n"
@@ -40,13 +42,17 @@
   },
   "usage": {
     "global": {
-      "full": 0,
+      "full": 15.83,
       "partial": 0,
-      "total": 0
+      "total": 15.83
     },
     "byBrowser": {
-      "desktop": {},
-      "mobile": {}
+      "desktop": {
+        "saf": 2.58
+      },
+      "mobile": {
+        "ios_saf": 13.25
+      }
     },
     "type": "estimated"
   },

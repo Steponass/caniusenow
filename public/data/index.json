@@ -10144,6 +10144,22 @@
     "baseline": "low"
   },
   {
+    "id": "mdn-api.CSS.layoutWorklet_static",
+    "name": "`layoutWorklet` static property",
+    "description": "`layoutWorklet` static property",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.CSS.registerProperty_static",
     "name": "`registerProperty()` static method",
     "description": "`registerProperty()` static method",
@@ -13632,6 +13648,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.Element.ariaActionsElements",
+    "name": "Element.ariaActionsElements",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 68.87,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.Element.ariaActiveDescendantElement",
     "name": "ARIA attribute reflection",
     "description": "WAI-ARIA attributes have corresponding properties on Element and ElementInternals objects.",
@@ -13815,12 +13847,12 @@
     "support": {
       "chr": "n",
       "ffx": "n",
-      "saf": "n",
+      "saf": "y",
       "edg": "n",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 0,
+    "usage": 15.83,
     "baseline": false
   },
   {
@@ -13831,12 +13863,12 @@
     "support": {
       "chr": "n",
       "ffx": "n",
-      "saf": "n",
+      "saf": "y",
       "edg": "n",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 0,
+    "usage": 15.83,
     "baseline": false
   },
   {
@@ -13847,12 +13879,12 @@
     "support": {
       "chr": "n",
       "ffx": "n",
-      "saf": "n",
+      "saf": "y",
       "edg": "n",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 0,
+    "usage": 15.83,
     "baseline": false
   },
   {
@@ -20704,6 +20736,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.MediaDevices.getDisplayMedia.audioSelection_option",
+    "name": "`audioSelection` option",
+    "description": "`audioSelection` option",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 67.91,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.MediaDevices.getDisplayMedia.preferCurrentTab_option",
     "name": "`preferCurrentTab` option",
     "description": "`preferCurrentTab` option",
@@ -23952,22 +24000,6 @@
     "baseline": false
   },
   {
-    "id": "mdn-api.Permissions.permission_accessibility-events",
-    "name": "`accessibility-events` permission",
-    "description": "`accessibility-events` permission",
-    "category": "JS API",
-    "support": {
-      "chr": "y",
-      "ffx": "n",
-      "saf": "n",
-      "edg": "y",
-      "ios_saf": "n",
-      "an_chr": "y"
-    },
-    "usage": 75.18,
-    "baseline": false
-  },
-  {
     "id": "mdn-api.Permissions.permission_background-sync",
     "name": "`background-sync` permission",
     "description": "`background-sync` permission",
@@ -26167,12 +26199,12 @@
     "support": {
       "chr": "y",
       "ffx": "y",
-      "saf": "n",
+      "saf": "y",
       "edg": "y",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "y"
     },
-    "usage": 73.2,
+    "usage": 84.83,
     "baseline": false
   },
   {
@@ -29005,6 +29037,278 @@
       "an_chr": "n"
     },
     "usage": 1.14,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_atSendCapacity",
+    "name": "`atSendCapacity` property in returned object",
+    "description": "`atSendCapacity` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_bytesAcknowledged",
+    "name": "`bytesAcknowledged` property in returned object",
+    "description": "`bytesAcknowledged` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 1.68,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_bytesLost",
+    "name": "`bytesLost` property in returned object",
+    "description": "`bytesLost` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_bytesReceived",
+    "name": "`bytesReceived` property in returned object",
+    "description": "`bytesReceived` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_bytesSent",
+    "name": "`bytesSent` property in returned object",
+    "description": "`bytesSent` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "a",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_datagrams",
+    "name": "`datagrams` property in returned object",
+    "description": "`datagrams` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "y",
+      "edg": "n",
+      "ios_saf": "y",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_datagrams_droppedIncoming",
+    "name": "`datagrams.droppedIncoming` property in returned object",
+    "description": "`datagrams.droppedIncoming` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "a",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_datagrams_expiredIncoming",
+    "name": "`datagrams.expiredIncoming` property in returned object",
+    "description": "`datagrams.expiredIncoming` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "a",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_datagrams_expiredOutgoing",
+    "name": "`datagrams.expiredOutgoing` property in returned object",
+    "description": "`datagrams.expiredOutgoing` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_datagrams_lostOutgoing",
+    "name": "`datagrams.lostOutgoing` property in returned object",
+    "description": "`datagrams.lostOutgoing` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_estimatedSendRate",
+    "name": "`estimatedSendRate` property in returned object",
+    "description": "`estimatedSendRate` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_minRtt",
+    "name": "`minRtt` property in returned object",
+    "description": "`minRtt` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_packetsLost",
+    "name": "`packetsLost` property in returned object",
+    "description": "`packetsLost` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_packetsReceived",
+    "name": "`packetsReceived` property in returned object",
+    "description": "`packetsReceived` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_packetsSent",
+    "name": "`packetsSent` property in returned object",
+    "description": "`packetsSent` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_rttVariation",
+    "name": "`rttVariation` property in returned object",
+    "description": "`rttVariation` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebTransport.getStats.return_object_property_smoothedRtt",
+    "name": "`smoothedRtt` property in returned object",
+    "description": "`smoothedRtt` property in returned object",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
+    },
+    "usage": 12.71,
     "baseline": false
   },
   {
@@ -33853,38 +34157,6 @@
       "an_chr": "n"
     },
     "usage": 11.64,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.background-repeat-x",
-    "name": "`background-repeat-x`",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "n",
-      "saf": "a",
-      "edg": "y",
-      "ios_saf": "a",
-      "an_chr": "y"
-    },
-    "usage": 92.92,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.background-repeat-y",
-    "name": "`background-repeat-y`",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "n",
-      "saf": "a",
-      "edg": "y",
-      "ios_saf": "a",
-      "an_chr": "y"
-    },
-    "usage": 92.92,
     "baseline": false
   },
   {
@@ -42240,6 +42512,22 @@
     "baseline": "high"
   },
   {
+    "id": "mdn-css.selectors.host.has_compound_selector",
+    "name": "`:host:has()` compound selector",
+    "description": "`:host:has()` compound selector",
+    "category": "CSS",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "y",
+      "edg": "y",
+      "ios_saf": "y",
+      "an_chr": "y"
+    },
+    "usage": 77.93,
+    "baseline": false
+  },
+  {
     "id": "mdn-css.selectors.host-context",
     "name": ":host-context()",
     "description": "`:host-context()`",
@@ -43270,13 +43558,13 @@
     "category": "CSS",
     "support": {
       "chr": "n",
-      "ffx": "n",
+      "ffx": "y",
       "saf": "y",
       "edg": "n",
       "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 0.01,
+    "usage": 0.38,
     "baseline": false
   },
   {
@@ -43318,13 +43606,13 @@
     "category": "CSS",
     "support": {
       "chr": "n",
-      "ffx": "n",
+      "ffx": "y",
       "saf": "y",
       "edg": "n",
       "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 0.01,
+    "usage": 2.44,
     "baseline": false
   },
   {
@@ -43566,6 +43854,22 @@
     },
     "usage": 84.53,
     "baseline": "low"
+  },
+  {
+    "id": "mdn-css.types.text-edge.ideographic",
+    "name": "Ideographic",
+    "description": "",
+    "category": "CSS",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 1.75,
+    "baseline": false
   },
   {
     "id": "mdn-css.types.timeline-range-name",
@@ -45382,13 +45686,13 @@
     "category": "HTML5",
     "support": {
       "chr": "y",
-      "ffx": "n",
+      "ffx": "y",
       "saf": "y",
       "edg": "y",
       "ios_saf": "y",
       "an_chr": "y"
     },
-    "usage": 85.88,
+    "usage": 86.25,
     "baseline": false
   },
   {
@@ -49533,6 +49837,22 @@
       "an_chr": "n"
     },
     "usage": 1.89,
+    "baseline": false
+  },
+  {
+    "id": "mdn-svg.global_attributes.drawable",
+    "name": "Drawable",
+    "description": "",
+    "category": "SVG",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 58.6,
     "baseline": false
   },
   {
