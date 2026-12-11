@@ -1,8 +1,8 @@
 {
   "id": "mdn-api.HTMLUserMediaElement",
   "source": "mdnbcd",
-  "name": "HTMLUserMediaElement",
-  "description": "",
+  "name": "<usermedia>",
+  "description": "The <usermedia> HTML element represents a button that, upon activation, toggles camera or microphone streams. If needed, it may prompt the user to choose whether to grant the page access to the camera and microphone.",
   "category": "JS API",
   "links": [],
   "support": {
@@ -70,15 +70,45 @@
     "supplementary": [
       {
         "source": "mdnbcd",
+        "id": "api.HTMLUserMediaElement.cancel_event",
+        "matched": "via-webfeatures"
+      },
+      {
+        "source": "mdnbcd",
         "id": "api.HTMLUserMediaElement.error",
+        "matched": "via-webfeatures"
+      },
+      {
+        "source": "mdnbcd",
+        "id": "api.HTMLUserMediaElement.error_event",
+        "matched": "via-webfeatures"
+      },
+      {
+        "source": "mdnbcd",
+        "id": "api.HTMLUserMediaElement.setConstraints",
         "matched": "via-webfeatures"
       },
       {
         "source": "mdnbcd",
         "id": "api.HTMLUserMediaElement.stream",
         "matched": "via-webfeatures"
+      },
+      {
+        "source": "mdnbcd",
+        "id": "api.HTMLUserMediaElement.stream_event",
+        "matched": "via-webfeatures"
+      },
+      {
+        "source": "mdnbcd",
+        "id": "html.elements.usermedia",
+        "matched": "via-webfeatures"
+      },
+      {
+        "source": "webfeatures",
+        "id": "usermedia",
+        "matched": "exact"
       }
     ]
   },
-  "caniuseUrl": "https://caniuse.com/?search=HTMLUserMediaElement"
+  "caniuseUrl": "https://caniuse.com/?search=%3Cusermedia%3E"
 }

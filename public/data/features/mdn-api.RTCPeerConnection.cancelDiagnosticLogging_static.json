@@ -67,7 +67,23 @@
       "source": "mdnbcd",
       "id": "api.RTCPeerConnection.cancelDiagnosticLogging_static"
     },
-    "supplementary": []
+    "supplementary": [
+      {
+        "source": "mdnbcd",
+        "id": "api.RTCPeerConnection.startDiagnosticLogging_static",
+        "matched": "via-webfeatures"
+      },
+      {
+        "source": "mdnbcd",
+        "id": "api.RTCPeerConnection.stopDiagnosticLogging_static",
+        "matched": "via-webfeatures"
+      },
+      {
+        "source": "webfeatures",
+        "id": "webrtc-diagnostic-logging",
+        "matched": "exact"
+      }
+    ]
   },
   "caniuseUrl": "https://caniuse.com/?search=%60cancelDiagnosticLogging()%60%20static%20method"
 }
