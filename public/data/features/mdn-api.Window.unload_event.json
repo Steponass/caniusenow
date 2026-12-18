@@ -4,7 +4,7 @@
   "name": "`unload` event",
   "description": "`unload` event",
   "category": "JS API",
-  "mdn": "https://developer.mozilla.org/docs/Web/API/Window/unload_event",
+  "mdn": "https://developer.mozilla.org/docs/Web/HTTP/Reference/Headers/Permissions-Policy/unload",
   "links": [],
   "support": {
     "chr": {
@@ -81,7 +81,18 @@
       "source": "mdnbcd",
       "id": "api.Window.unload_event"
     },
-    "supplementary": []
+    "supplementary": [
+      {
+        "source": "mdnbcd",
+        "id": "http.headers.Permissions-Policy.unload",
+        "matched": "via-webfeatures"
+      },
+      {
+        "source": "webfeatures",
+        "id": "unload",
+        "matched": "exact"
+      }
+    ]
   },
   "caniuseUrl": "https://caniuse.com/?search=%60unload%60%20event"
 }

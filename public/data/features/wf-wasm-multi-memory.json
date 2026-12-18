@@ -14,12 +14,13 @@
       "current": "y",
       "firstFull": "125"
     },
+    "saf": {
+      "current": "y",
+      "firstFull": "27.3"
+    },
     "edg": {
       "current": "y",
       "firstFull": "120"
-    },
-    "saf": {
-      "current": "n"
     },
     "opr": {
       "current": "y",
@@ -30,7 +31,8 @@
       "firstFull": "120"
     },
     "ios_saf": {
-      "current": "n"
+      "current": "y",
+      "firstFull": "27.3"
     },
     "an_chr": {
       "current": "y",
@@ -47,14 +49,15 @@
   },
   "usage": {
     "global": {
-      "full": 75,
+      "full": 75.01,
       "partial": 0,
-      "total": 75
+      "total": 75.01
     },
     "byBrowser": {
       "desktop": {
         "chr": 22.6,
         "ffx": 1.56,
+        "saf": 0.01,
         "edg": 4.57,
         "opr": 0.63
       },
@@ -65,7 +68,7 @@
     },
     "type": "estimated"
   },
-  "baseline": false,
+  "baseline": "low",
   "sourceData": {
     "primary": {
       "source": "webfeatures",

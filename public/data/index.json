@@ -205,7 +205,7 @@
       "an_chr": "y"
     },
     "usage": 97.28,
-    "baseline": "low"
+    "baseline": "high"
   },
   {
     "id": "async-functions",
@@ -2093,7 +2093,7 @@
       "an_chr": "y"
     },
     "usage": 97.18,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "css-masks",
@@ -3053,7 +3053,7 @@
       "an_chr": "y"
     },
     "usage": 75.7,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "css3-boxsizing",
@@ -7581,7 +7581,7 @@
       "an_chr": "y"
     },
     "usage": 72.91,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "text-decoration",
@@ -7965,7 +7965,7 @@
       "an_chr": "y"
     },
     "usage": 97.54,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "user-timing",
@@ -9440,6 +9440,22 @@
     "baseline": "high"
   },
   {
+    "id": "mdn-api.AudioWorkletGlobalScope.performance",
+    "name": "AudioWorkletGlobalScope.performance",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0.37,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.AuthenticatorAttestationResponse.getAuthenticatorData",
     "name": "Web authentication easy public key access",
     "description": "The getAuthenticatorData(), getPublicKey(), and getPublicKeyAlgorithm() methods of AuthenticatorAttestationResponse acce",
@@ -10176,6 +10192,38 @@
     "baseline": "low"
   },
   {
+    "id": "mdn-api.CSSColorValue",
+    "name": "CSSColorValue",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.CSSColorValue.parse_static",
+    "name": "`parse()` static method",
+    "description": "`parse()` static method",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.CSSContainerRule.conditions",
     "name": "CSSContainerRule.conditions",
     "description": "",
@@ -10448,6 +10496,102 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.CSSHSL",
+    "name": "CSSHSL",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.CSSHSL.CSSHSL",
+    "name": "`CSSHSL()` constructor",
+    "description": "`CSSHSL()` constructor",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.CSSHSL.alpha",
+    "name": "CSSHSL.alpha",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.CSSHWB",
+    "name": "CSSHWB",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.CSSHWB.CSSHWB",
+    "name": "`CSSHWB()` constructor",
+    "description": "`CSSHWB()` constructor",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.CSSHWB.alpha",
+    "name": "CSSHWB.alpha",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.CSSImageValue",
     "name": "CSS typed object model",
     "description": "The CSSStyleValue and its subclasses represent CSS values as distinct types instead of only strings. Also known as typed",
@@ -10642,6 +10786,54 @@
   {
     "id": "mdn-api.CSSPseudoElement.selectorText",
     "name": "CSSPseudoElement.selectorText",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 45.27,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.CSSRGB",
+    "name": "CSSRGB",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.CSSRGB.CSSRGB",
+    "name": "`CSSRGB()` constructor",
+    "description": "`CSSRGB()` constructor",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.CSSRGB.alpha",
+    "name": "CSSRGB.alpha",
     "description": "",
     "category": "JS API",
     "support": {
@@ -11325,7 +11517,7 @@
       "an_chr": "y"
     },
     "usage": 74.41,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-api.CommandEvent",
@@ -12592,6 +12784,54 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.Document.convertPointFromNode",
+    "name": "Document.convertPointFromNode",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 45.27,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.Document.convertQuadFromNode",
+    "name": "Document.convertQuadFromNode",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 45.27,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.Document.convertRectFromNode",
+    "name": "Document.convertRectFromNode",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 45.27,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.Document.cookie",
     "name": "Cookies",
     "description": "The Set-Cookie HTTP response header stores limited amounts of data that persist across request and response, creating sh",
@@ -12821,14 +13061,14 @@
     "description": "The getBoxQuads() method, when called on a document, element, pseudo-element, or text node, returns the list of DOMQuad ",
     "category": "JS API",
     "support": {
-      "chr": "n",
+      "chr": "y",
       "ffx": "n",
       "saf": "n",
-      "edg": "n",
+      "edg": "y",
       "ios_saf": "n",
-      "an_chr": "n"
+      "an_chr": "y"
     },
-    "usage": 0,
+    "usage": 45.27,
     "baseline": false
   },
   {
@@ -14592,6 +14832,54 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.FaceDetector",
+    "name": "FaceDetector",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.FaceDetector.FaceDetector",
+    "name": "`FaceDetector()` constructor",
+    "description": "`FaceDetector()` constructor",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.FaceDetector.detect",
+    "name": "FaceDetector.detect",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.FederatedCredential",
     "name": "Federated credentials",
     "description": "The FederatedCredential API represents the details required to authenticate a user using a third-party identity provider",
@@ -14647,12 +14935,12 @@
     "support": {
       "chr": "y",
       "ffx": "n",
-      "saf": "n",
+      "saf": "y",
       "edg": "y",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "y"
     },
-    "usage": 71.87,
+    "usage": 87.72,
     "baseline": false
   },
   {
@@ -15133,7 +15421,7 @@
       "an_chr": "y"
     },
     "usage": 77.56,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-api.FontFace.sizeAdjust",
@@ -15606,13 +15894,13 @@
     "category": "JS API",
     "support": {
       "chr": "y",
-      "ffx": "n",
+      "ffx": "a",
       "saf": "n",
       "edg": "y",
       "ios_saf": "n",
       "an_chr": "y"
     },
-    "usage": 70.25,
+    "usage": 70.62,
     "baseline": false
   },
   {
@@ -16845,7 +17133,7 @@
       "an_chr": "y"
     },
     "usage": 73.91,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-api.HTMLDialogElement.requestClose",
@@ -17133,6 +17421,22 @@
       "an_chr": "y"
     },
     "usage": 74.07,
+    "baseline": "low"
+  },
+  {
+    "id": "mdn-api.HTMLElement.scrollParent",
+    "name": "HTMLElement.scrollParent",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
     "baseline": false
   },
   {
@@ -17709,6 +18013,22 @@
       "an_chr": "y"
     },
     "usage": 77.6,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.HTMLIFrameElement.connectionAllowlist",
+    "name": "HTMLIFrameElement.connectionAllowlist",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
     "baseline": false
   },
   {
@@ -19344,6 +19664,70 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.HandwritingStroke",
+    "name": "HandwritingStroke",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.HandwritingStroke.HandwritingStroke",
+    "name": "`HandwritingStroke()` constructor",
+    "description": "`HandwritingStroke()` constructor",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.HandwritingStroke.addPoint",
+    "name": "HandwritingStroke.addPoint",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.HandwritingStroke.getPoints",
+    "name": "HandwritingStroke.getPoints",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.HighlightRegistry.highlightsFromPoint",
     "name": "Custom highlights from point",
     "description": "The CSS.highlights.highlightsFromPoint() method returns an array of Highlight objects at a specified point.",
@@ -19357,7 +19741,7 @@
       "an_chr": "y"
     },
     "usage": 72.88,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-api.IDBDatabase.abort_event",
@@ -19437,7 +19821,7 @@
       "an_chr": "y"
     },
     "usage": 72.7,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-api.IDBIndex.isAutoLocale",
@@ -19936,6 +20320,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.IntersectionObserver.IntersectionObserver.options_delay_parameter",
+    "name": "`options.delay` parameter",
+    "description": "`options.delay` parameter",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "y",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 75.54,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.IntersectionObserver.IntersectionObserver.options_trackVisibility_parameter",
     "name": "`options.trackVisibility` parameter",
     "description": "`options.trackVisibility` parameter",
@@ -20368,6 +20768,38 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.MLContext.createExportableTensor",
+    "name": "MLContext.createExportableTensor",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.MLContext.exportToGPU",
+    "name": "MLContext.exportToGPU",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.Magnetometer.Magnetometer",
     "name": "`Magnetometer()` constructor",
     "description": "`Magnetometer()` constructor",
@@ -20401,8 +20833,8 @@
   },
   {
     "id": "mdn-api.MathMLAnchorElement",
-    "name": "MathMLAnchorElement",
-    "description": "",
+    "name": "<a> (MathML)",
+    "description": "The <a> MathML element creates a hyperlink like the <a> HTML element. As a MathML element, it groups sub-expressions equ",
     "category": "JS API",
     "support": {
       "chr": "n",
@@ -21591,13 +22023,13 @@
     "support": {
       "chr": "y",
       "ffx": "y",
-      "saf": "n",
+      "saf": "y",
       "edg": "y",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "y"
     },
     "usage": 72.74,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-api.NavigateEvent.sourceElement",
@@ -21792,6 +22224,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.Navigator.createHandwritingRecognizer",
+    "name": "Navigator.createHandwritingRecognizer",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.Navigator.deviceMemory",
     "name": "Device memory",
     "description": "The navigator.deviceMemory property is the approximate amount of device memory, in gigabytes.",
@@ -21885,7 +22333,7 @@
       "an_chr": "y"
     },
     "usage": 47.64,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-api.Navigator.install",
@@ -22045,6 +22493,22 @@
       "an_chr": "y"
     },
     "usage": 75.18,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.Navigator.queryHandwritingRecognizer",
+    "name": "Navigator.queryHandwritingRecognizer",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
     "baseline": false
   },
   {
@@ -22433,40 +22897,8 @@
   },
   {
     "id": "mdn-api.NodeRange",
-    "name": "NodeRange",
-    "description": "",
-    "category": "JS API",
-    "support": {
-      "chr": "y",
-      "ffx": "n",
-      "saf": "n",
-      "edg": "y",
-      "ios_saf": "n",
-      "an_chr": "y"
-    },
-    "usage": 67.91,
-    "baseline": false
-  },
-  {
-    "id": "mdn-api.NodeRange.endContainer",
-    "name": "NodeRange.endContainer",
-    "description": "",
-    "category": "JS API",
-    "support": {
-      "chr": "y",
-      "ffx": "n",
-      "saf": "n",
-      "edg": "y",
-      "ios_saf": "n",
-      "an_chr": "y"
-    },
-    "usage": 67.91,
-    "baseline": false
-  },
-  {
-    "id": "mdn-api.NodeRange.startContainer",
-    "name": "NodeRange.startContainer",
-    "description": "",
+    "name": "OpaqueRange",
+    "description": "The createValueRange() for form elements, such as <textarea> or <input type=\"text\">, gets an OpaqueRange object that rep",
     "category": "JS API",
     "support": {
       "chr": "y",
@@ -23344,6 +23776,54 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.PerformanceContainerTiming.firstRenderTime",
+    "name": "PerformanceContainerTiming.firstRenderTime",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.PerformanceContainerTiming.intersectionRect",
+    "name": "PerformanceContainerTiming.intersectionRect",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.PerformanceContainerTiming.lastPaintedElement",
+    "name": "PerformanceContainerTiming.lastPaintedElement",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.PerformanceContainerTiming.paintTime",
     "name": "PerformanceContainerTiming.paintTime",
     "description": "",
@@ -23680,6 +24160,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.PerformanceResourceTiming.workerFinalSourceType",
+    "name": "PerformanceResourceTiming.workerFinalSourceType",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 70.98,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.PerformanceResourceTiming.workerMatchedRouterSource",
     "name": "PerformanceResourceTiming.workerMatchedRouterSource",
     "description": "",
@@ -23693,6 +24189,22 @@
       "an_chr": "y"
     },
     "usage": 55.29,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.PerformanceResourceTiming.workerMatchedSourceType",
+    "name": "PerformanceResourceTiming.workerMatchedSourceType",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 70.98,
     "baseline": false
   },
   {
@@ -23901,70 +24413,6 @@
       "an_chr": "n"
     },
     "usage": 2.43,
-    "baseline": false
-  },
-  {
-    "id": "mdn-api.PermissionsPolicy.allowedFeatures",
-    "name": "PermissionsPolicy.allowedFeatures",
-    "description": "",
-    "category": "JS API",
-    "support": {
-      "chr": "y",
-      "ffx": "n",
-      "saf": "n",
-      "edg": "y",
-      "ios_saf": "n",
-      "an_chr": "y"
-    },
-    "usage": 67.91,
-    "baseline": false
-  },
-  {
-    "id": "mdn-api.PermissionsPolicy.allowsFeature",
-    "name": "PermissionsPolicy.allowsFeature",
-    "description": "",
-    "category": "JS API",
-    "support": {
-      "chr": "y",
-      "ffx": "n",
-      "saf": "n",
-      "edg": "y",
-      "ios_saf": "n",
-      "an_chr": "y"
-    },
-    "usage": 67.91,
-    "baseline": false
-  },
-  {
-    "id": "mdn-api.PermissionsPolicy.features",
-    "name": "PermissionsPolicy.features",
-    "description": "",
-    "category": "JS API",
-    "support": {
-      "chr": "y",
-      "ffx": "n",
-      "saf": "n",
-      "edg": "y",
-      "ios_saf": "n",
-      "an_chr": "y"
-    },
-    "usage": 67.91,
-    "baseline": false
-  },
-  {
-    "id": "mdn-api.PermissionsPolicy.getAllowlistForFeature",
-    "name": "PermissionsPolicy.getAllowlistForFeature",
-    "description": "",
-    "category": "JS API",
-    "support": {
-      "chr": "y",
-      "ffx": "n",
-      "saf": "n",
-      "edg": "y",
-      "ios_saf": "n",
-      "an_chr": "y"
-    },
-    "usage": 67.91,
     "baseline": false
   },
   {
@@ -26012,8 +26460,8 @@
       "ios_saf": "y",
       "an_chr": "y"
     },
-    "usage": 77.35,
-    "baseline": false
+    "usage": 75.3,
+    "baseline": "low"
   },
   {
     "id": "mdn-api.Request.Request.options_parameter.duplex",
@@ -26028,7 +26476,7 @@
       "ios_saf": "n",
       "an_chr": "y"
     },
-    "usage": 77.34,
+    "usage": 75.29,
     "baseline": false
   },
   {
@@ -26045,22 +26493,6 @@
       "an_chr": "y"
     },
     "usage": 73.61,
-    "baseline": false
-  },
-  {
-    "id": "mdn-api.Request.destination.text",
-    "name": "`text` value",
-    "description": "`text` value",
-    "category": "JS API",
-    "support": {
-      "chr": "n",
-      "ffx": "y",
-      "saf": "n",
-      "edg": "n",
-      "ios_saf": "n",
-      "an_chr": "n"
-    },
-    "usage": 1.85,
     "baseline": false
   },
   {
@@ -27472,6 +27904,118 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.Text.convertPointFromNode",
+    "name": "Text.convertPointFromNode",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 45.27,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.Text.convertQuadFromNode",
+    "name": "Text.convertQuadFromNode",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 45.27,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.Text.convertRectFromNode",
+    "name": "Text.convertRectFromNode",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 45.27,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TextDetector",
+    "name": "TextDetector",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TextDetector.TextDetector",
+    "name": "`TextDetector()` constructor",
+    "description": "`TextDetector()` constructor",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TextDetector.create_static",
+    "name": "`create()` static method",
+    "description": "`create()` static method",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TextDetector.detect",
+    "name": "TextDetector.detect",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.TextEvent",
     "name": "TextEvent",
     "description": "",
@@ -27517,6 +28061,150 @@
       "an_chr": "y"
     },
     "usage": 95.01,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TimelineTrigger",
+    "name": "TimelineTrigger",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 69.97,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TimelineTrigger.TimelineTrigger",
+    "name": "`TimelineTrigger()` constructor",
+    "description": "`TimelineTrigger()` constructor",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 69.97,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TimelineTriggerRange.activationRangeEnd",
+    "name": "TimelineTriggerRange.activationRangeEnd",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 69.97,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TimelineTriggerRange.activationRangeStart",
+    "name": "TimelineTriggerRange.activationRangeStart",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 69.97,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TimelineTriggerRange.activeRangeEnd",
+    "name": "TimelineTriggerRange.activeRangeEnd",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 69.97,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TimelineTriggerRange.activeRangeStart",
+    "name": "TimelineTriggerRange.activeRangeStart",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 69.97,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TimelineTriggerRange.timeline",
+    "name": "TimelineTriggerRange.timeline",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 69.97,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TimelineTriggerRangeList",
+    "name": "TimelineTriggerRangeList",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 69.97,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.TimelineTriggerRangeList.@@iterator",
+    "name": "`[Symbol.iterator]`",
+    "description": "`[Symbol.iterator]`",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 69.97,
     "baseline": false
   },
   {
@@ -27646,22 +28334,6 @@
     },
     "usage": 95.52,
     "baseline": false
-  },
-  {
-    "id": "mdn-api.URL.canParse_static",
-    "name": "`canParse()` static method",
-    "description": "`canParse()` static method",
-    "category": "JS API",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 90.48,
-    "baseline": "high"
   },
   {
     "id": "mdn-api.URL.pathname.encodes_trailing_space_in_opaque_path",
@@ -28560,6 +29232,38 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.WebSocket.WebSocket.options_parameter.protocols",
+    "name": "WebSocket.WebSocket: Protocols",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.WebSocket.WebSocket.options_parameter.targetAddressSpace",
+    "name": "WebSocket.WebSocket: TargetAddressSpace",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.WebSocket.local_network_access",
     "name": "Subject to <a href=\"https://developer.mozilla.org/docs/Web/Security/Defenses/Local_network_access\">Local Network Access</a> restrictions",
     "description": "Subject to <a href=\"https://developer.mozilla.org/docs/Web/Security/Defenses/Local_network_access\">Local Network Access<",
@@ -29312,6 +30016,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.Window.browser",
+    "name": "Window.browser",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "y",
+      "saf": "y",
+      "edg": "y",
+      "ios_saf": "y",
+      "an_chr": "y"
+    },
+    "usage": 87.64,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.Window.captureEvents",
     "name": "Window.captureEvents",
     "description": "",
@@ -29920,6 +30640,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.WorkletPerformance",
+    "name": "WorkletPerformance",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0.37,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.XMLHttpRequest.setPrivateToken",
     "name": "XMLHttpRequest.setPrivateToken",
     "description": "",
@@ -29986,6 +30722,166 @@
   {
     "id": "mdn-api.XRAnchor.requestPersistentHandle",
     "name": "XRAnchor.requestPersistentHandle",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRBody",
+    "name": "XRBody",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRBody.@@iterator",
+    "name": "XRBody.@@iterator",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRBody.entries",
+    "name": "XRBody.entries",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRBody.forEach",
+    "name": "XRBody.forEach",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRBody.get",
+    "name": "XRBody.get",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRBody.keys",
+    "name": "XRBody.keys",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRBody.size",
+    "name": "XRBody.size",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRBody.values",
+    "name": "XRBody.values",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRBodySpace",
+    "name": "XRBodySpace",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRBodySpace.jointName",
+    "name": "XRBodySpace.jointName",
     "description": "",
     "category": "JS API",
     "support": {
@@ -30093,6 +30989,22 @@
       "an_chr": "y"
     },
     "usage": 71.11,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRFrame.body",
+    "name": "XRFrame.body",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
     "baseline": false
   },
   {
@@ -30224,6 +31136,54 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.XRGPUBinding.createCubeLayer",
+    "name": "XRGPUBinding.createCubeLayer",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRGPUBinding.createCylinderLayer",
+    "name": "XRGPUBinding.createCylinderLayer",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRGPUBinding.createEquirectLayer",
+    "name": "XRGPUBinding.createEquirectLayer",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.XRGPUBinding.createProjectionLayer",
     "name": "XRGPUBinding.createProjectionLayer",
     "description": "",
@@ -30240,8 +31200,40 @@
     "baseline": false
   },
   {
+    "id": "mdn-api.XRGPUBinding.createQuadLayer",
+    "name": "XRGPUBinding.createQuadLayer",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-api.XRGPUBinding.getPreferredColorFormat",
     "name": "XRGPUBinding.getPreferredColorFormat",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRGPUBinding.getSubImage",
+    "name": "XRGPUBinding.getSubImage",
     "description": "",
     "category": "JS API",
     "support": {
@@ -30274,6 +31266,22 @@
   {
     "id": "mdn-api.XRGPUBinding.nativeProjectionScaleFactor",
     "name": "XRGPUBinding.nativeProjectionScaleFactor",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
+    "id": "mdn-api.XRGPUBinding.usesDepthValues",
+    "name": "XRGPUBinding.usesDepthValues",
     "description": "",
     "category": "JS API",
     "support": {
@@ -31984,6 +32992,22 @@
     "baseline": "high"
   },
   {
+    "id": "mdn-css.at-rules.media.prefers-bold-text",
+    "name": "`@media: prefers-bold-text`",
+    "description": "",
+    "category": "CSS",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-css.at-rules.media.prefers-color-scheme",
     "name": "`prefers-color-scheme` media feature",
     "description": "`prefers-color-scheme` media feature",
@@ -32013,6 +33037,22 @@
       "an_chr": "y"
     },
     "usage": 93.39,
+    "baseline": false
+  },
+  {
+    "id": "mdn-css.at-rules.media.prefers-color-scheme.respects-meta-color-scheme",
+    "name": "Matches the single color scheme set by `&lt;meta name=\"color-scheme\"&gt;`",
+    "description": "Matches the single color scheme set by `&lt;meta name=\"color-scheme\"&gt;`",
+    "category": "CSS",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 2.43,
     "baseline": false
   },
   {
@@ -32205,7 +33245,7 @@
       "an_chr": "y"
     },
     "usage": 71.15,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-css.at-rules.supports.named-feature",
@@ -33197,7 +34237,7 @@
       "an_chr": "y"
     },
     "usage": 94.81,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-css.properties.alignment-baseline.text-bottom",
@@ -33207,12 +34247,12 @@
     "support": {
       "chr": "n",
       "ffx": "y",
-      "saf": "n",
+      "saf": "y",
       "edg": "n",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 1.89,
+    "usage": 17.74,
     "baseline": false
   },
   {
@@ -34542,6 +35582,22 @@
     },
     "usage": 91.64,
     "baseline": "high"
+  },
+  {
+    "id": "mdn-css.properties.clip-path.half-border-box",
+    "name": "clip-path: half-border-box",
+    "description": "",
+    "category": "CSS",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "y",
+      "edg": "n",
+      "ios_saf": "y",
+      "an_chr": "n"
+    },
+    "usage": 15.84,
+    "baseline": false
   },
   {
     "id": "mdn-css.properties.clip-path.is_animatable",
@@ -35981,7 +37037,7 @@
       "an_chr": "y"
     },
     "usage": 76.54,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-css.properties.hyphenate-limit-lines",
@@ -36262,13 +37318,13 @@
     "category": "CSS",
     "support": {
       "chr": "n",
-      "ffx": "n",
+      "ffx": "y",
       "saf": "y",
       "edg": "n",
       "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 15.84,
+    "usage": 18.27,
     "baseline": false
   },
   {
@@ -36278,13 +37334,13 @@
     "category": "CSS",
     "support": {
       "chr": "n",
-      "ffx": "n",
+      "ffx": "y",
       "saf": "n",
       "edg": "n",
       "ios_saf": "n",
       "an_chr": "n"
     },
-    "usage": 0,
+    "usage": 2.43,
     "baseline": false
   },
   {
@@ -36294,13 +37350,13 @@
     "category": "CSS",
     "support": {
       "chr": "n",
-      "ffx": "n",
+      "ffx": "y",
       "saf": "y",
       "edg": "n",
       "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 15.84,
+    "usage": 18.27,
     "baseline": false
   },
   {
@@ -36310,13 +37366,13 @@
     "category": "CSS",
     "support": {
       "chr": "n",
-      "ffx": "n",
+      "ffx": "y",
       "saf": "y",
       "edg": "n",
       "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 15.84,
+    "usage": 18.27,
     "baseline": false
   },
   {
@@ -39552,6 +40608,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-css.properties.shape-outside.half-border-box",
+    "name": "shape-outside: half-border-box",
+    "description": "",
+    "category": "CSS",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "y",
+      "edg": "n",
+      "ios_saf": "y",
+      "an_chr": "n"
+    },
+    "usage": 15.84,
+    "baseline": false
+  },
+  {
     "id": "mdn-css.properties.shape-outside.margin-box",
     "name": "shape-outside: margin-box",
     "description": "",
@@ -39856,51 +40928,19 @@
     "baseline": false
   },
   {
-    "id": "mdn-css.properties.text-box.alphabetic",
-    "name": "text-box: Alphabetic",
-    "description": "",
+    "id": "mdn-css.properties.text-box.context_inline",
+    "name": "Supported in inline layout",
+    "description": "Supported in inline layout",
     "category": "CSS",
     "support": {
-      "chr": "y",
+      "chr": "n",
       "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
     },
-    "usage": 88.07,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.text-box.auto",
-    "name": "text-box: Auto",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 88.07,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.text-box.cap",
-    "name": "text-box: Cap",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 88.07,
+    "usage": 12.59,
     "baseline": false
   },
   {
@@ -39920,150 +40960,6 @@
     "baseline": false
   },
   {
-    "id": "mdn-css.properties.text-box.inline_elements",
-    "name": "Works on inline elements",
-    "description": "Works on inline elements",
-    "category": "CSS",
-    "support": {
-      "chr": "n",
-      "ffx": "y",
-      "saf": "a",
-      "edg": "n",
-      "ios_saf": "a",
-      "an_chr": "n"
-    },
-    "usage": 12.59,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.text-box.none",
-    "name": "text-box: None",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 88.07,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.text-box.text",
-    "name": "text-box: Text",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 88.07,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.text-box.trim-both",
-    "name": "text-box: trim-both",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 88.07,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.text-box.trim-end",
-    "name": "text-box: trim-end",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 88.07,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.text-box.trim-start",
-    "name": "text-box: trim-start",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 88.07,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.text-box-edge.alphabetic",
-    "name": "text-box-edge: Alphabetic",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 88.07,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.text-box-edge.cap",
-    "name": "text-box-edge: Cap",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 88.07,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.text-box-edge.ex",
-    "name": "text-box-edge: Ex",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 88.07,
-    "baseline": false
-  },
-  {
     "id": "mdn-css.properties.text-box-edge.ideographic",
     "name": "text-box-edge: Ideographic",
     "description": "",
@@ -40080,19 +40976,19 @@
     "baseline": false
   },
   {
-    "id": "mdn-css.properties.text-box-edge.text",
-    "name": "text-box-edge: Text",
-    "description": "",
+    "id": "mdn-css.properties.text-box-trim.inline_elements",
+    "name": "Works on inline elements",
+    "description": "Works on inline elements",
     "category": "CSS",
     "support": {
-      "chr": "y",
+      "chr": "n",
       "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
+      "saf": "a",
+      "edg": "n",
+      "ios_saf": "a",
+      "an_chr": "n"
     },
-    "usage": 88.07,
+    "usage": 12.59,
     "baseline": false
   },
   {
@@ -40944,22 +41840,6 @@
     "baseline": "high"
   },
   {
-    "id": "mdn-css.properties.vertical-align.alphabetic",
-    "name": "vertical-align: Alphabetic",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "n",
-      "ffx": "y",
-      "saf": "n",
-      "edg": "n",
-      "ios_saf": "n",
-      "an_chr": "n"
-    },
-    "usage": 1.85,
-    "baseline": false
-  },
-  {
     "id": "mdn-css.properties.vertical-align.center",
     "name": "vertical-align: Center",
     "description": "",
@@ -40973,70 +41853,6 @@
       "an_chr": "n"
     },
     "usage": 1.89,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.vertical-align.central",
-    "name": "vertical-align: Central",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "n",
-      "ffx": "y",
-      "saf": "n",
-      "edg": "n",
-      "ios_saf": "n",
-      "an_chr": "n"
-    },
-    "usage": 1.85,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.vertical-align.hanging",
-    "name": "vertical-align: Hanging",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "n",
-      "ffx": "y",
-      "saf": "n",
-      "edg": "n",
-      "ios_saf": "n",
-      "an_chr": "n"
-    },
-    "usage": 1.85,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.vertical-align.ideographic",
-    "name": "vertical-align: Ideographic",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "n",
-      "ffx": "y",
-      "saf": "n",
-      "edg": "n",
-      "ios_saf": "n",
-      "an_chr": "n"
-    },
-    "usage": 1.85,
-    "baseline": false
-  },
-  {
-    "id": "mdn-css.properties.vertical-align.mathematical",
-    "name": "vertical-align: Mathematical",
-    "description": "",
-    "category": "CSS",
-    "support": {
-      "chr": "n",
-      "ffx": "y",
-      "saf": "n",
-      "edg": "n",
-      "ios_saf": "n",
-      "an_chr": "n"
-    },
-    "usage": 1.85,
     "baseline": false
   },
   {
@@ -42576,22 +43392,6 @@
     "baseline": false
   },
   {
-    "id": "mdn-css.types.attr.attr-name_accepts_namespaces",
-    "name": "`&lt;attr-name&gt;` accepts namespaces",
-    "description": "`&lt;attr-name&gt;` accepts namespaces",
-    "category": "CSS",
-    "support": {
-      "chr": "n",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "n",
-      "ios_saf": "y",
-      "an_chr": "n"
-    },
-    "usage": 1.75,
-    "baseline": false
-  },
-  {
     "id": "mdn-css.types.attr.raw-string",
     "name": "`raw-string`",
     "description": "",
@@ -42814,6 +43614,22 @@
     },
     "usage": 91.82,
     "baseline": "high"
+  },
+  {
+    "id": "mdn-css.types.color.color-mix.requires_color_interpolation_method",
+    "name": "Requires `&lt;color-interpolation-method&gt;`",
+    "description": "Requires `&lt;color-interpolation-method&gt;`",
+    "category": "CSS",
+    "support": {
+      "chr": "y",
+      "ffx": "y",
+      "saf": "y",
+      "edg": "y",
+      "ios_saf": "y",
+      "an_chr": "y"
+    },
+    "usage": 91.82,
+    "baseline": false
   },
   {
     "id": "mdn-css.types.color.color-mix.variadic_color_arguments",
@@ -43104,6 +43920,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-css.types.env.nested_references",
+    "name": "Nested substitution functions in the first argument",
+    "description": "Nested substitution functions in the first argument",
+    "category": "CSS",
+    "support": {
+      "chr": "n",
+      "ffx": "y",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0.55,
+    "baseline": false
+  },
+  {
     "id": "mdn-css.types.env.preferred-text-scale",
     "name": "Preferred text zoom variable `preferred-text-scale`",
     "description": "Preferred text zoom variable `preferred-text-scale`",
@@ -43197,7 +44029,7 @@
       "an_chr": "y"
     },
     "usage": 91.34,
-    "baseline": "low"
+    "baseline": "high"
   },
   {
     "id": "mdn-css.types.ident",
@@ -43453,7 +44285,7 @@
       "an_chr": "y"
     },
     "usage": 76.25,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-css.types.random.step",
@@ -46496,6 +47328,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-http.headers.Permissions-Policy.media-playback-while-not-visible",
+    "name": "`media-playback-while-not-visible`",
+    "description": "",
+    "category": "Other",
+    "support": {
+      "chr": "y",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "y",
+      "ios_saf": "n",
+      "an_chr": "y"
+    },
+    "usage": 65.05,
+    "baseline": false
+  },
+  {
     "id": "mdn-http.headers.Permissions-Policy.private-state-token-issuance",
     "name": "`private-state-token-issuance`",
     "description": "",
@@ -46525,22 +47373,6 @@
       "an_chr": "y"
     },
     "usage": 73.61,
-    "baseline": false
-  },
-  {
-    "id": "mdn-http.headers.Permissions-Policy.unload",
-    "name": "Unload",
-    "description": "",
-    "category": "Other",
-    "support": {
-      "chr": "y",
-      "ffx": "n",
-      "saf": "n",
-      "edg": "y",
-      "ios_saf": "n",
-      "an_chr": "y"
-    },
-    "usage": 73.8,
     "baseline": false
   },
   {
@@ -46848,6 +47680,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-http.headers.Sec-Required-Connection-Allowlist",
+    "name": "Sec-Required-Connection-Allowlist",
+    "description": "",
+    "category": "Other",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-http.headers.Sec-Secure-Session-Id",
     "name": "Device-bound session credentials",
     "description": "Device-bound session credentials is a protocol to request proof of possession of a private key. Regularly confirming key",
@@ -47152,22 +48000,6 @@
     "baseline": "high"
   },
   {
-    "id": "mdn-javascript.builtins.Array.@@iterator",
-    "name": "Array iterators",
-    "description": "[Symbol.iterator]",
-    "category": "JS API",
-    "support": {
-      "chr": "y",
-      "ffx": "y",
-      "saf": "y",
-      "edg": "y",
-      "ios_saf": "y",
-      "an_chr": "y"
-    },
-    "usage": 93.45,
-    "baseline": "high"
-  },
-  {
     "id": "mdn-javascript.builtins.Array.@@species",
     "name": "Symbol",
     "description": "[Symbol.species]",
@@ -47203,6 +48035,22 @@
     "id": "mdn-javascript.builtins.Array.copyWithin",
     "name": "Array copyWithin()",
     "description": "The copyWithin() method of arrays and typed arrays shifts or copies items of an array to another index of the array with",
+    "category": "JS API",
+    "support": {
+      "chr": "y",
+      "ffx": "y",
+      "saf": "y",
+      "edg": "y",
+      "ios_saf": "y",
+      "an_chr": "y"
+    },
+    "usage": 93.45,
+    "baseline": "high"
+  },
+  {
+    "id": "mdn-javascript.builtins.Array.entries",
+    "name": "Array iterators",
+    "description": "Arrays are iterable with the for … of statement and enumerable with the methods entries(), keys(), and values().",
     "category": "JS API",
     "support": {
       "chr": "y",
@@ -47405,7 +48253,7 @@
       "an_chr": "y"
     },
     "usage": 73.91,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-javascript.builtins.AsyncFunction.AsyncFunction.enforces_trusted_types",
@@ -48157,7 +49005,7 @@
       "an_chr": "y"
     },
     "usage": 69.05,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-javascript.builtins.Iterator.join",
@@ -48173,7 +49021,7 @@
       "an_chr": "y"
     },
     "usage": 69.34,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-javascript.builtins.Iterator.windows",
@@ -48205,7 +49053,7 @@
       "an_chr": "y"
     },
     "usage": 69.49,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-javascript.builtins.JSON",
@@ -48416,6 +49264,22 @@
     "baseline": false
   },
   {
+    "id": "mdn-javascript.builtins.Promise.isPromise",
+    "name": "`Promise.isPromise()`",
+    "description": "",
+    "category": "JS API",
+    "support": {
+      "chr": "n",
+      "ffx": "n",
+      "saf": "n",
+      "edg": "n",
+      "ios_saf": "n",
+      "an_chr": "n"
+    },
+    "usage": 0,
+    "baseline": false
+  },
+  {
     "id": "mdn-javascript.builtins.Promise.try",
     "name": "Promise.try()",
     "description": "The Promise.try() static method returns a promise that takes a callback of any kind (returns or throws, synchronously or",
@@ -48557,7 +49421,7 @@
       "an_chr": "y"
     },
     "usage": 89.59,
-    "baseline": "low"
+    "baseline": "high"
   },
   {
     "id": "mdn-javascript.builtins.String",
@@ -48784,9 +49648,9 @@
     "baseline": "high"
   },
   {
-    "id": "mdn-javascript.builtins.TypedArray.entries",
-    "name": "Typed array iterators",
-    "description": "Typed arrays are iterable with the for … of statement and enumerable with the methods entries(), keys(), and values().",
+    "id": "mdn-javascript.builtins.TypedArray.every",
+    "name": "Typed array iteration methods",
+    "description": "Typed array iteration methods",
     "category": "JS API",
     "support": {
       "chr": "y",
@@ -48800,9 +49664,9 @@
     "baseline": "high"
   },
   {
-    "id": "mdn-javascript.builtins.TypedArray.every",
-    "name": "Typed array iteration methods",
-    "description": "Typed array iteration methods",
+    "id": "mdn-javascript.builtins.TypedArray.keys",
+    "name": "Typed array iterators",
+    "description": "Typed arrays are iterable with the for … of statement and enumerable with the methods entries(), keys(), and values().",
     "category": "JS API",
     "support": {
       "chr": "y",
@@ -49068,7 +49932,7 @@
       "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 15.84,
+    "usage": 0.01,
     "baseline": false
   },
   {
@@ -49142,13 +50006,13 @@
     "category": "JS API",
     "support": {
       "chr": "n",
-      "ffx": "n",
+      "ffx": "y",
       "saf": "y",
       "edg": "n",
       "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 15.84,
+    "usage": 16.22,
     "baseline": false
   },
   {
@@ -49197,7 +50061,7 @@
       "an_chr": "y"
     },
     "usage": 66.91,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "mdn-javascript.statements.import.import_source.import_wasm_modules",
@@ -49376,22 +50240,6 @@
     "baseline": false
   },
   {
-    "id": "mdn-svg.global_attributes.drawable",
-    "name": "Drawable",
-    "description": "",
-    "category": "SVG",
-    "support": {
-      "chr": "y",
-      "ffx": "n",
-      "saf": "n",
-      "edg": "y",
-      "ios_saf": "n",
-      "an_chr": "y"
-    },
-    "usage": 58.6,
-    "baseline": false
-  },
-  {
     "id": "mdn-svg.global_attributes.font-width",
     "name": "`font-width`",
     "description": "",
@@ -49559,12 +50407,12 @@
     "support": {
       "chr": "n",
       "ffx": "y",
-      "saf": "n",
+      "saf": "y",
       "edg": "n",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "n"
     },
-    "usage": 2.43,
+    "usage": 2.44,
     "baseline": false
   },
   {
@@ -49687,9 +50535,9 @@
     "support": {
       "chr": "y",
       "ffx": "n",
-      "saf": "n",
+      "saf": "y",
       "edg": "y",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "y"
     },
     "usage": 72.41,
@@ -49792,22 +50640,6 @@
     "baseline": "high"
   },
   {
-    "id": "wf-opaquerange",
-    "name": "OpaqueRange",
-    "description": "The createValueRange() for form elements, such as <textarea> or <input type=\"text\">, gets an OpaqueRange object that rep",
-    "category": "Other",
-    "support": {
-      "chr": "n",
-      "ffx": "n",
-      "saf": "n",
-      "edg": "n",
-      "ios_saf": "n",
-      "an_chr": "n"
-    },
-    "usage": 0,
-    "baseline": false
-  },
-  {
     "id": "wf-rect-xywh",
     "name": "rect() and xywh()",
     "description": "The rect() CSS function creates a rectangle shape with insets from the edges of an element. The xywh() CSS function crea",
@@ -49902,6 +50734,22 @@
     },
     "usage": 0,
     "baseline": false
+  },
+  {
+    "id": "wf-url-canparse",
+    "name": "URL.canParse()",
+    "description": "The URL.canParse() static method checks whether a URL can be parsed into a valid URL object. It's an alternative to call",
+    "category": "Other",
+    "support": {
+      "chr": "y",
+      "ffx": "y",
+      "saf": "y",
+      "edg": "y",
+      "ios_saf": "y",
+      "an_chr": "y"
+    },
+    "usage": 90.48,
+    "baseline": "high"
   },
   {
     "id": "wf-video-dynamic-range",
@@ -50055,13 +50903,13 @@
     "support": {
       "chr": "y",
       "ffx": "y",
-      "saf": "n",
+      "saf": "y",
       "edg": "y",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "y"
     },
-    "usage": 74.09,
-    "baseline": false
+    "usage": 74.1,
+    "baseline": "low"
   },
   {
     "id": "wf-wasm-multi-memory",
@@ -50071,13 +50919,13 @@
     "support": {
       "chr": "y",
       "ffx": "y",
-      "saf": "n",
+      "saf": "y",
       "edg": "y",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "y"
     },
-    "usage": 75,
-    "baseline": false
+    "usage": 75.01,
+    "baseline": "low"
   },
   {
     "id": "wf-wasm-simd-relaxed",
@@ -50087,13 +50935,13 @@
     "support": {
       "chr": "y",
       "ffx": "y",
-      "saf": "n",
+      "saf": "y",
       "edg": "y",
-      "ios_saf": "n",
+      "ios_saf": "y",
       "an_chr": "y"
     },
     "usage": 75.72,
-    "baseline": false
+    "baseline": "low"
   },
   {
     "id": "wf-wasm-string-builtins",

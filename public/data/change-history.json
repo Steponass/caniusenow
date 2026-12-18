@@ -1,6 +1,563 @@
 {
-  "lastUpdated": "2026-12-17T08:34:56.421Z",
+  "lastUpdated": "2026-12-18T08:26:25.586Z",
   "entries": [
+    {
+      "timestamp": "2026-12-18T08:26:25.586Z",
+      "previousCommit": "a297e6b5a97fcbc786c96b0120d8bd22be300171",
+      "currentCommit": "pending",
+      "totalChanges": 42,
+      "changes": [
+        {
+          "featureId": "async-clipboard",
+          "changes": {
+            "baseline": {
+              "old": "low",
+              "new": "high"
+            }
+          }
+        },
+        {
+          "featureId": "css-marker-pseudo",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "css3-attr",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "temporal",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "user-select-none",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-api.CSSPseudoElement.selectorText",
+          "changes": {
+            "usage": {
+              "old": 0,
+              "new": 45.27,
+              "delta": 45.27
+            },
+            "support": [
+              {
+                "browser": "chr",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "edg",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "an_chr",
+                "old": "n",
+                "new": "y"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "mdn-api.CloseWatcher",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-api.Document.getBoxQuads",
+          "changes": {
+            "usage": {
+              "old": 0,
+              "new": 45.27,
+              "delta": 45.27
+            },
+            "support": [
+              {
+                "browser": "chr",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "edg",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "an_chr",
+                "old": "n",
+                "new": "y"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "mdn-api.FetchLaterResult",
+          "changes": {
+            "usage": {
+              "old": 71.87,
+              "new": 87.72,
+              "delta": 15.849999999999994
+            },
+            "support": [
+              {
+                "browser": "saf",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "ios_saf",
+                "old": "n",
+                "new": "y"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "mdn-api.FontFace.ascentOverride",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-api.GPUSupportedFeatures.feature_texture-component-swizzle",
+          "changes": {
+            "support": [
+              {
+                "browser": "ffx",
+                "old": "n",
+                "new": "a"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "mdn-api.HTMLDialogElement.closedBy",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-api.HTMLElement.popover.hint",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-api.HighlightRegistry.highlightsFromPoint",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-api.IDBIndex.getAllRecords",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-api.NavigateEvent.intercept.precommitHandler_option",
+          "changes": {
+            "support": [
+              {
+                "browser": "saf",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "ios_saf",
+                "old": "n",
+                "new": "y"
+              }
+            ],
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-api.Navigator.globalPrivacyControl",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-api.Request.Request.options_parameter.body.accepts_readablestream",
+          "changes": {
+            "usage": {
+              "old": 77.35,
+              "new": 75.3,
+              "delta": -2.049999999999997
+            },
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-api.Request.Request.options_parameter.duplex",
+          "changes": {
+            "usage": {
+              "old": 77.34,
+              "new": 75.29,
+              "delta": -2.049999999999997
+            }
+          }
+        },
+        {
+          "featureId": "mdn-css.at-rules.supports.at-rule",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-css.properties.alignment-baseline",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-css.properties.alignment-baseline.text-bottom",
+          "changes": {
+            "usage": {
+              "old": 1.89,
+              "new": 17.74,
+              "delta": 15.849999999999998
+            },
+            "support": [
+              {
+                "browser": "saf",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "ios_saf",
+                "old": "n",
+                "new": "y"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "mdn-css.properties.hyphenate-limit-chars",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-css.properties.line-clamp.ellipsis",
+          "changes": {
+            "usage": {
+              "old": 15.84,
+              "new": 18.27,
+              "delta": 2.4299999999999997
+            },
+            "support": [
+              {
+                "browser": "ffx",
+                "old": "n",
+                "new": "y"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "mdn-css.properties.line-clamp.height-based_clamping",
+          "changes": {
+            "usage": {
+              "old": 0,
+              "new": 2.43,
+              "delta": 2.43
+            },
+            "support": [
+              {
+                "browser": "ffx",
+                "old": "n",
+                "new": "y"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "mdn-css.properties.line-clamp.no-ellipsis",
+          "changes": {
+            "usage": {
+              "old": 15.84,
+              "new": 18.27,
+              "delta": 2.4299999999999997
+            },
+            "support": [
+              {
+                "browser": "ffx",
+                "old": "n",
+                "new": "y"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "mdn-css.properties.line-clamp.string",
+          "changes": {
+            "usage": {
+              "old": 15.84,
+              "new": 18.27,
+              "delta": 2.4299999999999997
+            },
+            "support": [
+              {
+                "browser": "ffx",
+                "old": "n",
+                "new": "y"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "mdn-css.types.gradient.conic-gradient.hue_interpolation_method",
+          "changes": {
+            "baseline": {
+              "old": "low",
+              "new": "high"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-css.types.random",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-javascript.builtins.AsyncDisposableStack",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-javascript.builtins.Iterator.includes",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-javascript.builtins.Iterator.join",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-javascript.builtins.Iterator.zipKeyed",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-javascript.builtins.Set.difference",
+          "changes": {
+            "baseline": {
+              "old": "low",
+              "new": "high"
+            }
+          }
+        },
+        {
+          "featureId": "mdn-javascript.operators.import.defer",
+          "changes": {
+            "usage": {
+              "old": 15.84,
+              "new": 0.01,
+              "delta": -15.83
+            }
+          }
+        },
+        {
+          "featureId": "mdn-javascript.regular_expressions.buffer_boundary_assertion",
+          "changes": {
+            "support": [
+              {
+                "browser": "ffx",
+                "old": "n",
+                "new": "y"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "mdn-javascript.statements.import.import_attributes.type_text",
+          "changes": {
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "wf-custom-ellipses",
+          "changes": {
+            "support": [
+              {
+                "browser": "saf",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "ios_saf",
+                "old": "n",
+                "new": "y"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "wf-justify-self-block",
+          "changes": {
+            "support": [
+              {
+                "browser": "saf",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "ios_saf",
+                "old": "n",
+                "new": "y"
+              }
+            ]
+          }
+        },
+        {
+          "featureId": "wf-wasm-memory64",
+          "changes": {
+            "support": [
+              {
+                "browser": "saf",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "ios_saf",
+                "old": "n",
+                "new": "y"
+              }
+            ],
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "wf-wasm-multi-memory",
+          "changes": {
+            "support": [
+              {
+                "browser": "saf",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "ios_saf",
+                "old": "n",
+                "new": "y"
+              }
+            ],
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        },
+        {
+          "featureId": "wf-wasm-simd-relaxed",
+          "changes": {
+            "support": [
+              {
+                "browser": "saf",
+                "old": "n",
+                "new": "y"
+              },
+              {
+                "browser": "ios_saf",
+                "old": "n",
+                "new": "y"
+              }
+            ],
+            "baseline": {
+              "old": false,
+              "new": "low"
+            }
+          }
+        }
+      ]
+    },
     {
       "timestamp": "2026-12-17T08:34:56.421Z",
       "previousCommit": "0bba093fe10695106bf7701835dd6aee54cf676a",
